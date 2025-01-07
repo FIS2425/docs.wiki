@@ -62,7 +62,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 ### Microservicio Avanzado
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
-| Frontend con rutas y navegación                                      |    ✔️   | [Frontend](https://github.com/FIS2425/frontend)|
+| Frontend con rutas y navegación                                      |    ✔️   | [Frontend](https://github.com/FIS2425/frontend/blob/develop/src/App.jsx)|
 | Pruebas en la interfaz de usuario                                    |       |            |
 | Patrón materialized view para mantener estado                        |       |            |
 | Cachés o mecanismos de optimización de acceso a datos                |      | |
