@@ -103,7 +103,7 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 
 |<a name="user-content-hasta-10-puntos"></a>**Criterio**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
-|Feature toggles|[ ✅ ]||
+|Feature toggles|[ ✅ ]| Ej. [Creación de Staff](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L54-L75)|
 |6 Microservicio avanzado|[ ✅ ]|[Microservicio avanzado](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#microservicio-avanzado)|
 |4 Aplicación avanzada|[ ✅ ]|[Aplicación avanzada](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#aplicación-avanzada)|
 ## **Clockify**
