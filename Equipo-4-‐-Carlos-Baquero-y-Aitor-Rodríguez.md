@@ -122,8 +122,10 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 
 ---
 ## **Clockify Tracking**
-  - **Carlos Baquero Villena:** .
-  - **Aitor Rodríguez Dueñas:** .
+  - **Carlos Baquero Villena:**
+[clockify carlos](https://app.clockify.me/shared/677d6e13385de95e563f91bd) 
+  - **Aitor Rodríguez Dueñas:**
+[clockify aitor](https://app.clockify.me/shared/677d6dc7ebf9ce23b4dde56e)
 ---
 ## **DEMO**
 - **Link:** [Insert a link to the video showing the microservice in action]
