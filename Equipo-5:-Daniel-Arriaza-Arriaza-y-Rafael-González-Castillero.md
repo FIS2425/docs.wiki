@@ -1,3 +1,5 @@
+# **Equipo 5: Daniel Arriaza Arriaza y Rafael González Castillero**
+
 **Leyenda de Equipos**:
 
 - Equipo 1: Antonio Rodríguez Ruiz y Álvaro González Frías
@@ -64,7 +66,7 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 
 |<a name="user-content-aplicación-avanzada"></a>**Característica**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
-|Frontend común que integre los frontends de microservicios|[ ✅ ]||
+|Frontend común que integre los frontends de microservicios|[ ✅ ]|[Frontend](https://github.com/FIS2425/frontend/tree/main)|
 |Pruebas de integración entre microservicios en CI/CD|[ ]||
 |Uso de un API Gateway avanzado|[ ✅ ]| [API Gateway](https://github.com/FIS2425/api-gateway) |
 |Sistema de comunicación asíncrona|[ ✅ ]| Ej: [Logger](https://github.com/FIS2425/logger-svc) |
@@ -78,7 +80,7 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 |Microservicio mínimo|[ ✅ ]| [Microservicio básico](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#microservicio-basico)|
 |CA de la aplicación con > 2 planes y con API externa|[ ✅ ]| [Customer Agreement](https://github.com/FIS2425/docs/tree/main/agreement) |
 |Doc de Resumen del microservicio|[ ✅ ]| [Wiki](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#descripción-del-api-rest) |
-|Vídeo del microservicio o app funcionando|[ ✅ ]| [Demo de Clinical History](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-González-Castillero#enlace-al-video)|
+|Vídeo del microservicio o app funcionando|[ ✅ ]| [Demo de Clinical History](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-González-Castillero#enlace-al-vídeo)|
 |Presentación de 30 minutos por grupo|[ ✅ ]| [Presentación](https://www.canva.com/design/DAGbb5Fw5jU/TlBWQMOB_KBxOjySXxj6xQ/edit?utm_content=DAGbb5Fw5jU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) |
 ### **Hasta 7 puntos[](#hasta-7-puntos)**
 [](#hasta-7-puntos)
@@ -101,13 +103,13 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 
 |<a name="user-content-hasta-10-puntos"></a>**Criterio**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
-|Feature toggles|[ ✅ ]| Ej. [Creación de Staff](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L54-L75)|
-|6 Microservicio avanzado|[ ✅ ]|[Microservicio avanzado](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#microservicio-avanzado)|
+|Feature toggles|[ ✅ ]|Ej: [Creación de Staff](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L54-L75)|
+|6 Microservicio avanzado|[ ✅ ]|[Microservicio avanzado](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#microservicio-avanzado)*|
 |4 Aplicación avanzada|[ ✅ ]|[Aplicación avanzada](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#aplicación-avanzada)|
+
 ## **Clockify**
-[Clockify Rafa](https://app.clockify.me/shared/677d7657060a2a4e14175b5f)
+[Clockify Rafael González Castillero](https://app.clockify.me/shared/677d7657060a2a4e14175b5f)
 
-[Clockify Dani](https://app.clockify.me/shared/677d72d6385de95e563fa2db)
+[Clockify Daniel Arriaza Arriaza](https://app.clockify.me/shared/677d72d6385de95e563fa2db)
 
-## **Enlace al vídeo[](#enlace-al-video)**
-[](#enlace-al-video)
+## **Enlace al vídeo**
