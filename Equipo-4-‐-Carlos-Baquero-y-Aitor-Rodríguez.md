@@ -118,7 +118,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
 | Feature Toggle                       |    ✔️   | [StaffController](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L29-L75)           |
-| 6 microservicios avanzados                       |    ✔️   | [Cumplimos 6 (_revisar sección de arriba_)           |
+| 6 microservicios avanzados                       |    ✔️   | Cumplimos 6 (_revisar sección de arriba_)           |
 | 4 app avanzada                       |    ✔️   | Cumplimos 5 (_revisar sección de arriba_)             |
 
 
