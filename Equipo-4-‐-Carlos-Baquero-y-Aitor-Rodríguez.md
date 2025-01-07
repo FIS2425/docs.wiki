@@ -1,5 +1,12 @@
-# Wiki para Staff Microservice⚕️ y Alert Microservice 📧
-Esto es la Wiki para ambos microservicios, es decir, tanto [alert](https://github.com/FIS2425/alert-svc) como [staff](https://github.com/FIS2425/staff-svc) son parte de nuestro trabajo como pareja Carlos Baquero Villena (carbaqvil) y Aitor Rodríguez Dueñas (aitorddue). Pertenecemos al grupo de **CloudMedix**.
+# **Equipo 4: Carlos Baquero Villena y Aitor Rodríguez Dueñas**
+
+**Leyenda de Equipos**:
+
+- Equipo 1: Antonio Rodríguez Ruiz y Álvaro González Frías
+- Equipo 2: María García Cáceres y Manuel Sánchez Jiménez
+- Equipo 3: Álvaro Bernal Caunedo y Adrián Romero Flores
+- Equipo 4: Carlos Baquero Villena y Aitor Rodríguez Dueñas
+- Equipo 5: Daniel Arriaza Arriaza y Rafael González Castillero
 
 ## **Nivel de Acabado**
 |         Tipo              | Nivel |
