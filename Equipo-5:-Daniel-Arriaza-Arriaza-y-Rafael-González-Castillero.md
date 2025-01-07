@@ -80,7 +80,7 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 |Microservicio mínimo|[ ✅ ]| [Microservicio básico](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#microservicio-basico)|
 |CA de la aplicación con > 2 planes y con API externa|[ ✅ ]| [Customer Agreement](https://github.com/FIS2425/docs/tree/main/agreement) |
 |Doc de Resumen del microservicio|[ ✅ ]| [Wiki](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#descripción-del-api-rest) |
-|Vídeo del microservicio o app funcionando|[ ✅ ]| Demo de Clinical History|
+|Vídeo del microservicio o app funcionando|[ ✅ ]| [Demo de Clinical History](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-González-Castillero#enlace-al-video)|
 |Presentación de 30 minutos por grupo|[ ✅ ]| [Presentación](https://www.canva.com/design/DAGbb5Fw5jU/TlBWQMOB_KBxOjySXxj6xQ/edit?utm_content=DAGbb5Fw5jU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) |
 ### **Hasta 7 puntos[](#hasta-7-puntos)**
 [](#hasta-7-puntos)
