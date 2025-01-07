@@ -118,7 +118,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 |----------------------------------------------------------------------|----------|------------------------|
 | Feature Toggle                       |    ✔️   | [StaffController](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L29-L75)           |
 | 6 microservicios avanzados                       |    ✔️   | Cumplimos [6](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/_edit#microservicio-avanzado)          |
-| 4 app avanzada                       |    ✔️   | Cumplimos [4](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/_edit#app-avanzada)|
+| 4 app avanzada                       |    ✔️   | Cumplimos [4](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/#app-avanzada)|
 
 ---
 ## **Clockify Tracking**
