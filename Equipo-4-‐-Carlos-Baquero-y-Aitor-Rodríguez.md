@@ -110,7 +110,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | 20 pruebas implementadas                       |    ✔️   | [Testing de Staff](https://github.com/FIS2425/staff-svc/tree/main/tests) y [Testing de Alert](https://github.com/FIS2425/alert-svc/tree/main/tests/unit)           |
 | API REST con OPENAPI                     |    ✔️   | [Staff](https://github.com/FIS2425/staff-svc/blob/main/openapi.yaml) y [Alert](https://github.com/FIS2425/alert-svc/blob/main/openapi.yaml)           |
 | 5 microservicios avanzados                     |    ✔️   | Cumplimos 6 (_revisar sección de arriba_)           |
-| 3 de app avanzada                     |    ✔️   | Cumplimos 5 (_revisar sección de arriba_)            |
+| 3 de app avanzada                     |    ✔️   | Cumplimos 4 (_revisar sección de arriba_)            |
 
 
 ### Hasta 10 ptos
@@ -118,7 +118,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 |----------------------------------------------------------------------|----------|------------------------|
 | Feature Toggle                       |    ✔️   | [StaffController](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L29-L75)           |
 | 6 microservicios avanzados                       |    ✔️   | Cumplimos 6 (_revisar sección de arriba_)           |
-| 4 app avanzada                       |    ✔️   | Cumplimos 5 (_revisar sección de arriba_)             |
+| 4 app avanzada                       |    ✔️   | Cumplimos 4 (_revisar sección de arriba_)             |
 
 
 ## **Clockify Tracking**
