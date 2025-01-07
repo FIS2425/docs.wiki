@@ -95,7 +95,7 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 |<a name="user-content-hasta-9-puntos"></a>**Criterio**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
 |20 pruebas implementadas (escenarios positivos y negativos)|[ ✅ ]|[Pruebas](https://github.com/FIS2425/history-svc/blob/main/tests)|
-|API-REST con OpenAPI|[ ✅ ]|[Doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)|
+|API-REST con OpenAPI|[ ✅ ]|[Doc](https://github.com/FIS2425/history-svc/blob/main/openapi.yaml)|
 |5 Microservicio avanzado|[ ✅ ]|[Microservicio avanzado](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#microservicio-avanzado)|
 |3 Aplicación avanzada|[ ✅ ]|[Aplicación avanzada](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#aplicación-avanzada)|
 ### **Hasta 10 puntos[](#hasta-10-puntos)**
