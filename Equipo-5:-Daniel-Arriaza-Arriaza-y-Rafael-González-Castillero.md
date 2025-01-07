@@ -27,7 +27,7 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 
 **Criterio**|**Cumplido**|**Evidencia**|
 | --- | --- | --- |
-|API REST: GET, POST, PUT y DELETE|[ ✅ ]|[API]([openapi.md](https://github.com/FIS2425/history-svc/blob/main/openapi.md))|
+|API REST: GET, POST, PUT y DELETE|[ ✅ ]|[API](https://github.com/FIS2425/history-svc/blob/main/openapi.md)
 |Autenticación|[ ✅ ]|Middlewares: [Verify Token](https://github.com/FIS2425/history-svc/blob/main/src/middleware/verifyToken.js) & [Verify Auth](https://github.com/FIS2425/history-svc/blob/main/src/middleware/verifyAuth.js)|
 |Frontend|[ ✅ ]|Captura de una vista|
 |Desplegado y accesible|[ ✅ ] |(meter url)|
