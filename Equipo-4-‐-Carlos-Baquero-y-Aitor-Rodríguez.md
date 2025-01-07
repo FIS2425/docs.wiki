@@ -56,7 +56,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | Validación de datos antes de almacenarlos (e.g., Mongoose)           |    ✔️   | [Schema validado](https://github.com/FIS2425/staff-svc/blob/main/src/schemas/Doctor.js) y validado con [JOI](https://github.com/FIS2425/staff-svc/blob/main/src/utils/validation.js)|
 | Código fuente gestionado con GitHub y uso de integración continua    |    ✔️   | [Repo en Github](https://github.com/FIS2425/staff-svc) y [Actions(CI)](https://github.com/FIS2425/staff-svc/actions)          |
 | Imagen Docker definida                                               |    ✔️   | [Imagen de Docker Staff](https://hub.docker.com/r/cloudmedix/staff) y [Imagen Docker Alert](https://hub.docker.com/r/cloudmedix/alert)|
-| Pruebas de componente con Jest o similar                             |    ✔️   | [Tests de componentes](https://github.com/FIS2425/staff-svc/blob/main/tests/unit/controllers/staff.test.js)           |
+| Pruebas de componente con Jest o similar                             |    ✔️   | [Tests de controlador](https://github.com/FIS2425/staff-svc/blob/main/tests/unit/controllers/staff.test.js) y [test de schemas](https://github.com/FIS2425/staff-svc/blob/main/tests/unit/schemas/doctor.test.js)          |
 | Pruebas de integración con la base de datos                          |    ✔️   | [Test de Integración](https://github.com/FIS2425/staff-svc/blob/main/tests/integration/db.test.js)           |
 
 ### Microservicio Avanzado
