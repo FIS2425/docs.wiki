@@ -109,4 +109,5 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 
 [Clockify Dani](https://app.clockify.me/shared/677d72d6385de95e563fa2db)
 
-## **Enlace al vídeo**
+## **Enlace al vídeo[](#enlace-al-video)**
+[](#enlace-al-video)
