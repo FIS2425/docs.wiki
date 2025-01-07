@@ -55,7 +55,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | Persistencia con MongoDB u otra base de datos no SQL                 |    ✔️   | [MONGO](https://github.com/FIS2425/staff-svc/blob/main/src/config/index.js)           |
 | Validación de datos antes de almacenarlos (e.g., Mongoose)           |    ✔️   | [Schema validado](https://github.com/FIS2425/staff-svc/blob/main/src/schemas/Doctor.js)|
 | Código fuente gestionado con GitHub y uso de integración continua    |    ✔️   | [Repo en Github](https://github.com/FIS2425/staff-svc) y [Actions(CI)](https://github.com/FIS2425/staff-svc/actions)          |
-| Imagen Docker definida                                               |    ✔️   | [Imagen de Docker](https://hub.docker.com/r/cloudmedix/staff)|
+| Imagen Docker definida                                               |    ✔️   | [Imagen de Docker Staff](https://hub.docker.com/r/cloudmedix/staff) y [Imagen Docker Alert](https://hub.docker.com/r/cloudmedix/alert)|
 | Pruebas de componente con Jest o similar                             |    ✔️   | [Tests de componentes](https://github.com/FIS2425/staff-svc/blob/main/tests/unit/controllers/staff.test.js)           |
 | Pruebas de integración con la base de datos                          |    ✔️   | [Test de Integración](https://github.com/FIS2425/staff-svc/blob/main/tests/integration/db.test.js)           |
 
