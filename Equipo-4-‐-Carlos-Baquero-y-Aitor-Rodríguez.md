@@ -13,7 +13,7 @@
 |-------------------------------|----------|
 | Microservicio (Pareja [Staff & Alert]) |    Avanzado - 10|
 | Aplicación Completa | Avanzado - 10   |
-
+---
 ## **Descripción del Microservicio de Staff 👨‍⚕️**
 El microservicio de Staff se encarga de la creación y gestión de los doctores de las clínicas.
 
@@ -41,7 +41,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | Método | Path                        | Descripción                              |
 |--------|-----------------------------|------------------------------------------|
 | POST   | `/alert/alert-appointment`  | Enviar alerta de una cita médica         |
-
+---
 ## **Justificación**
 ### Microservicio Básico
 |          Criterio                                                    | Cumplido |        Evidencia       |
@@ -93,7 +93,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | Interacción completa entre los microservicios                       |    ✔️   | [Microservicios](https://github.com/FIS2425)           |
 | CA de la aplicación con > 2 planes y con API externa                      |    ✔️   | [CA](https://github.com/FIS2425/docs/tree/main/agreement)|
 | Doc de Resumen del microservicio                     |    ✔️   | [Esta wiki](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez)           |
-| Vídeo del microservicio o app funcionando                       |    ✔️   | Final de la wiki en **DEMO**           |
+| Vídeo del microservicio o app funcionando                       |    ✔️   | Final de la wiki en [DEMO](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez#demo)           |
 | Presentación de 30 minutos por grupo                       |    ✔️   | Se realiza en clase [ppt](https://www.canva.com/design/DAGbb5Fw5jU/TlBWQMOB_KBxOjySXxj6xQ/edit).          |
 
 
@@ -101,7 +101,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
 | App Básica                      |    ✔️   | Sección de arriba           |
-| 3 microservicios avanzados                     |    ✔️   | Cumplimos 6 (_revisar sección de arriba_)         |
+| 3 microservicios avanzados                     |    ✔️   | Cumplimos [6](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/_edit#microservicio-avanzado)         |
 
 
 ### Hasta 9 ptos
@@ -109,23 +109,22 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 |----------------------------------------------------------------------|----------|------------------------|
 | 20 pruebas implementadas                       |    ✔️   | [Testing de Staff](https://github.com/FIS2425/staff-svc/tree/main/tests) y [Testing de Alert](https://github.com/FIS2425/alert-svc/tree/main/tests/unit)           |
 | API REST con OPENAPI                     |    ✔️   | [Staff](https://github.com/FIS2425/staff-svc/blob/main/openapi.yaml) y [Alert](https://github.com/FIS2425/alert-svc/blob/main/openapi.yaml)           |
-| 5 microservicios avanzados                     |    ✔️   | Cumplimos 6 (_revisar sección de arriba_)           |
-| 3 de app avanzada                     |    ✔️   | Cumplimos 4 (_revisar sección de arriba_)            |
+| 5 microservicios avanzados                     |    ✔️   | Cumplimos [6](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/_edit#microservicio-avanzado)          |
+| 3 de app avanzada                     |    ✔️   | Cumplimos [4](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/_edit#app-avanzada)           |
 
 
 ### Hasta 10 ptos
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
 | Feature Toggle                       |    ✔️   | [StaffController](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L29-L75)           |
-| 6 microservicios avanzados                       |    ✔️   | Cumplimos 6 (_revisar sección de arriba_)           |
-| 4 app avanzada                       |    ✔️   | Cumplimos 4 (_revisar sección de arriba_)             |
+| 6 microservicios avanzados                       |    ✔️   | Cumplimos [6](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/_edit#microservicio-avanzado)          |
+| 4 app avanzada                       |    ✔️   | Cumplimos [4](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/_edit#app-avanzada)|
 
-
+---
 ## **Clockify Tracking**
-- **Contribuciones:**
   - **Carlos Baquero Villena:** .
   - **Aitor Rodríguez Dueñas:** .
-
+---
 ## **DEMO**
 - **Link:** [Insert a link to the video showing the microservice in action]
 
