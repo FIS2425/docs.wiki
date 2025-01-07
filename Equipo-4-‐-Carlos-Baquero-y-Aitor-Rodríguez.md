@@ -31,7 +31,7 @@ Documentación de la [API de Staff](https://github.com/FIS2425/staff-svc/blob/ma
 | GET    | `/staff/me`                                      | Obtener el doctor autenticado                       |
 
 ## **Descripción del Microservicio de Alert❗**
-El microservicio de Alert se encarga del envión de correos de la clínica.
+El microservicio de Alert se encarga del envío de correos de la clínica.
 
 ### **Descripción de la API**
 Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/main/openapi.yaml).
