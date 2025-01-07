@@ -86,7 +86,6 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | Uso de API Gateway con funcionalidad avanzada                       |    ✔️   | [Api-Gateway](https://github.com/FIS2425/api-gateway)           |
 | Comunicación asíncrona con sistema de cola de mensajes              |    ✔️   | [Logger](https://github.com/FIS2425/logger-svc)           |
 | Mecanismo para deshacer transacciones distribuidas                  |    ✔️   | [Staff+Auth](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L76-L117)           |
-| Customer Agreement                        |    ✔️   | [CA](https://github.com/FIS2425/docs/tree/main/agreement)           |
 
 ### Hasta 5 ptos
 |          Criterio                                                    | Cumplido |        Evidencia       |
