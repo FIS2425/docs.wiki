@@ -47,7 +47,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
 | API REST implementando métodos GET, POST, PUT y DELETE               |    ✔️   | [API](https://github.com/FIS2425/staff-svc/blob/main/openapi.yaml)|
-| Mecanismo de autenticación                                           |    ✔️   | [Integración con Auth](https://github.com/FIS2425/authorization-svc)|
+| Mecanismo de autenticación                                           |    ✔️   | [Middleware de Auth](https://github.com/FIS2425/staff-svc/blob/main/src/middleware/verifyAuth.js)|
 | Frontend que permita operaciones de la API                           |    ✔️   | [Frontend](https://github.com/FIS2425/frontend)|
 | Despliegue accesible desde la nube                                   |    ✔️   | [Frontend](https://github.com/FIS2425/frontend) y [API-gateway](https://github.com/FIS2425/api-gateway)|
 | API accesible en una dirección bien versionada                       |    ✔️   | [OPENAPI.YAML](https://github.com/FIS2425/staff-svc/blob/main/openapi.yaml)|
