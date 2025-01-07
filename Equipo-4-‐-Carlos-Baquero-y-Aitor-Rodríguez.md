@@ -17,96 +17,30 @@
 ## **Descripción del Microservicio de Staff 👨‍⚕️**
 El microservicio de Staff se encarga de la creación y gestión de los doctores de las clínicas.
 
-### **Descripción de la API**
-Documentación en: 
+### **Descripción de la API de Staff**
+Documentación de la [API de Staff](https://github.com/FIS2425/staff-svc/blob/main/openapi.yaml).
+### **Endpoints - Staff**
 
-- **Endpoints:**
-
-  1. **POST /staff/register**
-     - **Description:** Register a new doctor.
-     - **Request Body:**
-       ```json
-       {
-         "name": "string",
-         "surname": "string",
-         "specialty": "string",
-         "dni": "string",
-         "clinicId": "string",
-         "password": "string",
-         "email": "string"
-       }
-       ```
-     - **Responses:**
-       - `201`: Doctor created successfully
-       - `400`: Bad request
-
-  2. **GET /staff/{doctorId}**
-     - **Description:** Retrieve doctor details by ID.
-     - **Path Parameter:**
-       - `doctorId` (string, required): The ID of the doctor.
-     - **Responses:**
-       - `200`: Doctor retrieved successfully
-       - `404`: Doctor not found
-
-  3. **PUT /staff/{doctorId}**
-     - **Description:** Update a doctor’s specialty.
-     - **Path Parameter:**
-       - `doctorId` (string, required): The ID of the doctor.
-     - **Request Body:**
-       ```json
-       {
-         "specialty": "string"
-       }
-       ```
-     - **Responses:**
-       - `200`: Specialty updated successfully
-       - `404`: Doctor not found
-
-  4. **DELETE /staff/{doctorId}**
-     - **Description:** Delete a doctor.
-     - **Path Parameter:**
-       - `doctorId` (string, required): The ID of the doctor.
-     - **Responses:**
-       - `204`: Doctor deleted successfully
-       - `404`: Doctor not found
-
-  5. **GET /staff/clinic/{clinicId}/speciality/{speciality}**
-     - **Description:** Retrieve doctors by specialty in a clinic.
-     - **Path Parameters:**
-       - `clinicId` (string, required): The ID of the clinic.
-       - `speciality` (string, optional): The specialty of the doctors.
-     - **Responses:**
-       - `200`: List of doctors
-       - `404`: No doctors found
-
-  6. **GET /staff/me**
-     - **Description:** Retrieve authenticated doctor details.
-     - **Responses:**
-       - `200`: Authenticated doctor retrieved successfully
-       - `404`: Authenticated doctor not found
-       - `400`: Error retrieving authenticated doctor
+| Método | Path                                             | Descripción                                           |
+|--------|--------------------------------------------------|-------------------------------------------------------|
+| POST   | `/staff/register`                                | Registrar un nuevo doctor                            |
+| GET    | `/staff/{doctorId}`                              | Obtener un doctor por ID                             |
+| PUT    | `/staff/{doctorId}`                              | Actualizar la especialidad de un doctor              |
+| DELETE | `/staff/{doctorId}`                              | Eliminar un doctor                                   |
+| GET    | `/staff/clinic/{clinicId}/speciality/{speciality}`| Obtener doctores por especialidad en una clínica     |
+| GET    | `/staff/me`                                      | Obtener el doctor autenticado                       |
 
 ## **Descripción del Microservicio de Alert❗**
-### **Descripción de la API**
-Documentación en: 
-- **Endpoints:**
+El microservicio de Alert se encarga del envión de correos de la clínica.
 
-  1. **POST /alert/alert-appointment**
-     - **Description:** Send a medical appointment alert.
-     - **Request Body:**
-       ```json
-       {
-         "email": "string",
-         "clinic": "string",
-         "dateAppointment": "string",
-         "doctorName": "string"
-       }
-       ```
-     - **Responses:**
-       - `200`: Email sent and scheduled successfully
-       - `400`: Missing required fields
-       - `500`: Internal server error
-       - `503`: Email service temporarily unavailable
+### **Descripción de la API**
+Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/main/openapi.yaml).
+
+### **Endpoints - Alert**
+
+| Método | Path                        | Descripción                              |
+|--------|-----------------------------|------------------------------------------|
+| POST   | `/alert/alert-appointment`  | Enviar alerta de una cita médica         |
 
 ## **Justificación**
 ### Microservicio Básico
@@ -133,50 +67,59 @@ Documentación en:
 | Patrón materialized view para mantener estado                        |       |            |
 | Cachés o mecanismos de optimización de acceso a datos                |      | |
 | Consumo de API externa o almacenamiento en la nube                   |    ✔️   | [SendGrid](https://github.com/FIS2425/alert-svc/blob/8d00bf4040474ac19e1e31e69b208a4aff37056c/src/controllers/alertController.js#L2)           |
-| Mecanismo de autenticación basado en JWT o equivalente               |      |           |
+| Mecanismo de autenticación basado en JWT o equivalente               |    ✔️ |  [Middleware de Auth](https://github.com/FIS2425/staff-svc/blob/main/src/middleware/verifyAuth.js)|
 | Implementación del patrón "circuit breaker"                          |    ✔️   | [Opossum](https://github.com/FIS2425/alert-svc/blob/8d00bf4040474ac19e1e31e69b208a4aff37056c/src/controllers/alertController.js#L3C1-L3C38)           |
 | Microservicio adicional con arquitectura serverless                  |    ✔️   | [Alert con Knative](https://github.com/FIS2425/alert-svc/blob/main/kubernetes/alert-svc-service.yaml)           |
-| Gestión de capacidad como throttling o feature toggles               |       |            |
+| Gestión de capacidad como throttling o feature toggles               |   ✔️   |  [Feature Toggle](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L29-L75)          |
 | Otras extensiones acordadas con el profesor                          |       |            |
 
 ### App Básica
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
 | Interacción completa entre los microservicios                       |    ✔️   | [Microservicios](https://github.com/FIS2425)           |
-| Integración realizada a través del backend                          |    ✔️   | [Microservicios](https://github.com/FIS2425)           |
 
 ### App Avanzada
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
 | Frontend común que integre los microservicios                       |    ✔️   | [Frontend](https://github.com/FIS2425/frontend)           |
-| Pruebas de integración automatizadas con otros microservicios       |       | [          |
-| Uso de API Gateway con funcionalidad avanzada                       |    ✔️   | [Api-Gateway](url)           |
-| Comunicación asíncrona con sistema de cola de mensajes              |    ✔️   | [link](url)           |
-| Mecanismo para deshacer transacciones distribuidas                  |    ✔️   | [link](url)           |
-| Otras extensiones acordadas con el profesor                         |    ✔️   | [link](url)           |
+| Pruebas de integración automatizadas con otros microservicios       |       |           |
+| Uso de API Gateway con funcionalidad avanzada                       |    ✔️   | [Api-Gateway](https://github.com/FIS2425/api-gateway)           |
+| Comunicación asíncrona con sistema de cola de mensajes              |    ✔️   | [Logger](https://github.com/FIS2425/logger-svc)           |
+| Mecanismo para deshacer transacciones distribuidas                  |    ✔️   | [Staff+Auth](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L76-L117)           |
+| Customer Agreement                        |    ✔️   | [CA](https://github.com/FIS2425/docs/tree/main/agreement)           |
 
 ### Hasta 5 ptos
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
 | Interacción completa entre los microservicios                       |    ✔️   | [Microservicios](https://github.com/FIS2425)           |
+| CA de la aplicación con > 2 planes y con API externa                      |    ✔️   | [CA](https://github.com/FIS2425/docs/tree/main/agreement)|
+| Doc de Resumen del microservicio                     |    ✔️   | [Esta wiki](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez)           |
+| Vídeo del microservicio o app funcionando                       |    ✔️   | Final de la wiki en **DEMO**           |
+| Presentación de 30 minutos por grupo                       |    ✔️   | Se realiza en clase [ppt](https://www.canva.com/design/DAGbb5Fw5jU/TlBWQMOB_KBxOjySXxj6xQ/edit).          |
 
 
 ### Hasta 7 ptos
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
-| Interacción completa entre los microservicios                       |    ✔️   | [Microservicios](https://github.com/FIS2425)           |
+| App Básica                      |    ✔️   | Sección de arriba           |
+| 3 microservicios avanzados                     |    ✔️   | Cumplimos 6 (_revisar sección de arriba_)         |
 
 
 ### Hasta 9 ptos
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
-| Interacción completa entre los microservicios                       |    ✔️   | [Microservicios](https://github.com/FIS2425)           |
+| 20 pruebas implementadas                       |    ✔️   | [Testing de Staff](https://github.com/FIS2425/staff-svc/tree/main/tests) y [Testing de Alert](https://github.com/FIS2425/alert-svc/tree/main/tests/unit)           |
+| API REST con OPENAPI                     |    ✔️   | [Staff](https://github.com/FIS2425/staff-svc/blob/main/openapi.yaml) y [Alert](https://github.com/FIS2425/alert-svc/blob/main/openapi.yaml)           |
+| 5 microservicios avanzados                     |    ✔️   | Cumplimos 6 (_revisar sección de arriba_)           |
+| 3 de app avanzada                     |    ✔️   | Cumplimos 5 (_revisar sección de arriba_)            |
 
 
 ### Hasta 10 ptos
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
-| Interacción completa entre los microservicios                       |    ✔️   | [Microservicios](https://github.com/FIS2425)           |
+| Feature Toggle                       |    ✔️   | [StaffController](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L29-L75)           |
+| 6 microservicios avanzados                       |    ✔️   | [Cumplimos 6 (_revisar sección de arriba_)           |
+| 4 app avanzada                       |    ✔️   | Cumplimos 5 (_revisar sección de arriba_)             |
 
 
 ## **Clockify Tracking**
