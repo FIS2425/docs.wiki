@@ -53,7 +53,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | API accesible en una dirección bien versionada                       |    ✔️   | [OPENAPI.YAML](https://github.com/FIS2425/staff-svc/blob/main/openapi.yaml)|
 | Documentación completa de operaciones, peticiones y respuestas       |    ✔️   | [OPENAPI.YAML](https://github.com/FIS2425/staff-svc/blob/main/openapi.yaml)|
 | Persistencia con MongoDB u otra base de datos no SQL                 |    ✔️   | [MONGO](https://github.com/FIS2425/staff-svc/blob/main/src/config/index.js)           |
-| Validación de datos antes de almacenarlos (e.g., Mongoose)           |    ✔️   | [Schema validado](https://github.com/FIS2425/staff-svc/blob/main/src/schemas/Doctor.js)|
+| Validación de datos antes de almacenarlos (e.g., Mongoose)           |    ✔️   | [Schema validado](https://github.com/FIS2425/staff-svc/blob/main/src/schemas/Doctor.js) y validado con [JOI](https://github.com/FIS2425/staff-svc/blob/main/src/utils/validation.js)|
 | Código fuente gestionado con GitHub y uso de integración continua    |    ✔️   | [Repo en Github](https://github.com/FIS2425/staff-svc) y [Actions(CI)](https://github.com/FIS2425/staff-svc/actions)          |
 | Imagen Docker definida                                               |    ✔️   | [Imagen de Docker Staff](https://hub.docker.com/r/cloudmedix/staff) y [Imagen Docker Alert](https://hub.docker.com/r/cloudmedix/alert)|
 | Pruebas de componente con Jest o similar                             |    ✔️   | [Tests de componentes](https://github.com/FIS2425/staff-svc/blob/main/tests/unit/controllers/staff.test.js)           |
