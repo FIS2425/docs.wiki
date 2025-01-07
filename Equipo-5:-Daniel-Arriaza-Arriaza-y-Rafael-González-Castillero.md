@@ -96,16 +96,16 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 | :-: | :-: | :-: |
 |20 pruebas implementadas (escenarios positivos y negativos)|[ ✅ ]|[Pruebas](https://github.com/FIS2425/history-svc/blob/main/tests)|
 |API-REST con OpenAPI|[ ✅ ]|[Doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)|
-|5 Microservicio avanzado|[ ✅ ]|Mostrado previamente|
-|3 Aplicación avanzada|[ ✅ ]|Mostrado previamente|
+|5 Microservicio avanzado|[ ✅ ]|[Microservicio avanzado](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#microservicio-avanzado)|
+|3 Aplicación avanzada|[ ✅ ]|[Aplicación avanzada](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#aplicacion-avanzada)|
 ### **Hasta 10 puntos[](#hasta-10-puntos)**
 [](#hasta-10-puntos)
 
 |<a name="user-content-hasta-10-puntos"></a>**Criterio**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
 |Feature toggles|[ ✅ ]||
-|6 Microservicio avanzado|[ ✅ ]|Mostrado previamente|
-|4 Aplicación avanzada|[ ✅ ]|Mostrado previamente|
+|6 Microservicio avanzado|[ ✅ ]|[Microservicio avanzado](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#microservicio-avanzado)|
+|4 Aplicación avanzada|[ ✅ ]|[Aplicación avanzada](https://github.com/FIS2425/docs/wiki/Equipo-5:-Daniel-Arriaza-Arriaza-y-Rafael-Gonz%C3%A1lez-Castillero#aplicacion-avanzada)|
 ## **Clockify**
 [Clockify Rafa](https://app.clockify.me/shared/677d7657060a2a4e14175b5f)
 
