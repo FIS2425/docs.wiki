@@ -11,7 +11,7 @@
 ## **Nivel de acabado**
 | Categoría                          | Nivel de Acabado | 1-10 |
 |------------------------------------|------------------|------|
-| Microservicio Individual           |         |   |
+| Microservicio Individual(Patient + Payment)|         |   |
 | Aplicación Completa                |                  |      |
 
 
