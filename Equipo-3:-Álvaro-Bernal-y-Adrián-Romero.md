@@ -11,7 +11,7 @@
 | Microservicio Individual (Appointments + Workshifts) | Avanzado | 10 |
 | Aplicación Completa | Avanzado | 10 |
 
-En concreto, por el esfuerzo realizado y por la ayuda prestada al resto del equipo considero que mis compañeros Adrián Romero Flores y Antonio Rodríguez Ruíz deberían ser puntuados con la mejor nota posible.
+En concreto, por el esfuerzo realizado y por la ayuda prestada al resto del equipo considero que mis compañeros Adrián Romero Flores, Antonio Rodríguez Ruíz y yo mismo (Álvaro Bernal Caunedo) deberíamos ser puntuados con la máxima nota.
 
 ## Descripción de la aplicación
 
