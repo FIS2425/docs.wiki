@@ -23,7 +23,7 @@ La aplicación permite a los usuarios realizar operaciones críticas como progra
 
 ## Descomposición en microservicios
 
-Nuestro equipo ha sido el responsable de implementar los microservicios de **_authorization_** y **_logger_**.
+Nuestro equipo ha sido el responsable de implementar los microservicios de **_clinical history_**.
 
 | Nombre del Microservicio     | Puerto | Descripción                                                     | Pareja asociada                         |
 |------------------------------|--------|-----------------------------------------------------------------|-----------------------------------------|
