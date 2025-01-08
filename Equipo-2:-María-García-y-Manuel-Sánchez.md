@@ -11,8 +11,8 @@
 ## **Nivel de acabado**
 | Categoría                          | Nivel de Acabado | 1-10 |
 |------------------------------------|------------------|------|
-| Microservicio Individual(Patient + Payment)|         |   |
-| Aplicación Completa                |                  |      |
+| Microservicios Individuales (Patient + Payment)|    Avanzado     |  10 |
+| Aplicación Completa                |        Avanzado          |   10   |
 
 
 ## **Descripción del API Rest**
@@ -83,7 +83,7 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 
 |**Criterio**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
-|Integración completa entre microservicios|[✅]||
+|Integración completa entre microservicios|[✅]|[Microservicios](https://github.com/FIS2425)|
 
 
 ### **Aplicación Avanzada**
@@ -103,7 +103,7 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 |Microservicio mínimo|[✅]|Mostrado previamente|
 |CA de la aplicación con > 2 planes y con API externa|[✅]| [Enlace](https://github.com/FIS2425/docs/tree/main/agreement) |
 |Doc de Resumen del microservicio|[✅]|Contenido de esta wiki|
-|Vídeo del microservicio o app funcionando|[]|Enlace al vídeo|
+|Vídeo del microservicio o app funcionando|[✅]|[Enlace al vídeo](https://www.youtube.com/watch?v=6V593DxvsIc)|
 |Presentación de 30 minutos por grupo|[✅]|Realizada en clase|
 
 
@@ -132,4 +132,8 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 ## **Clockify**
 [Report](https://github.com/FIS2425/docs/blob/main/report.pdf)
 ## **Enlace al vídeo**
+https://youtu.be/6V593DxvsIc
+
+## **Imagen**
+![image](https://github.com/user-attachments/assets/fcb5620c-1ddf-4ea5-88da-2a371f1b9568)
 
