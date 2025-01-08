@@ -1,5 +1,3 @@
-# **Equipo 5: Daniel Arriaza Arriaza y Rafael González Castillero**
-
 **Leyenda de Equipos**:
 
 - Equipo 1: Antonio Rodríguez Ruiz y Álvaro González Frías
