@@ -15,6 +15,35 @@
 | [Microservicio Clinical History](https://github.com/FIS2425/history-svc/tree/main) | Avanzado | 10 |
 | Aplicación Completa | Avanzado | 10 |
 
+## Descripción de la aplicación
+
+**CloudMedix** es una aplicación de consultoría médica diseñada para gestionar de manera eficiente los procesos relacionados con una clínica o sistema de salud mediante una arquitectura basada en microservicios. Cada microservicio tiene una funcionalidad específica, como la autenticación de usuarios, gestión de pagos, notificaciones, historial clínico, turnos laborales, y citas médicas.
+
+La aplicación permite a los usuarios realizar operaciones críticas como programar citas, gestionar datos de pacientes y personal, y procesar pagos, garantizando modularidad, escalabilidad y facilidad de mantenimiento. Además, incluye un sistema de registro de eventos para el monitoreo y auditoría de las operaciones realizadas.
+
+## Descomposición en microservicios
+
+Nuestro equipo ha sido el responsable de implementar los microservicios de **_authorization_** y **_logger_**.
+
+| Nombre del Microservicio     | Puerto | Descripción                                                     | Pareja asociada                         |
+|------------------------------|--------|-----------------------------------------------------------------|-----------------------------------------|
+| Auth Service                | 3001   | Servicio de autenticación y gestión de sesiones.               | Antonio Rodríguez y Álvaro González     |
+| Payment Service             | 3003   | Servicio de procesamiento de pagos.                            | María García y Manuel Sánchez           |
+| Alert Service               | 3004   | Servicio de notificación y alertas.                            | Carlos Baquero y Aitor Rodríguez        |
+| Clinical History Service    | 3005   | Servicio de gestión del historial clínico de pacientes.        | **Daniel Arriaza y Rafael González** [Enlace al microservicio](https://github.com/FIS2425/history-svc)        |
+| Patient Service             | 3006   | Servicio de gestión de datos de pacientes.                     | María García y Manuel Sánchez           |
+| Staff Service               | 3007   | Servicio de gestión de datos de personal.                      | Carlos Baquero y Aitor Rodríguez        |
+| Clinic Service              | 3003   | Servicio de gestión de información de clínicas.                | María García y Manuel Sánchez           |
+| Event Logger                | 3009   | Servicio de registro de eventos del sistema.                   | Antonio Rodríguez y Álvaro González     |
+| Work Shift Service          | 3011   | Servicio de gestión de turnos laborales del personal.          | Álvaro Bernal y Adrián Romero           |
+| Appointment Service         | 3012   | Servicio de programación de citas médicas.                     | Álvaro Bernal y Adrián Romero           |
+
+![image](https://github.com/user-attachments/assets/868fcdd7-5a30-4475-9fde-0e275f1987e9)
+
+## Customer Agreement
+
+El Customer Agreement de la aplicación CloudMedix se encuentra disponible en nuestro repositorio de documentación: [Enlace al Customer Agreement](https://github.com/FIS2425/docs/wiki)
+
 ## **Descripción del API Rest**
 **Descripción general**
 El **API REST de Clinical History Service** está diseñado para gestionar el historial de cada paciente. Este microservicio está preparado para que un paciente pueda ver su historial, y que un administrador de la clínica o un doctor puedan acceder y modificar dicho historial. El historial clínico contiene la información médica relevante de cada paciente, como las condiciones médicas, alergias,los tratamientos que debe seguir y archivos (analíticas e imágenes médicas). Asimismo, es posible generar un resumen en formato PDF de su historial, con información identificativa del paciente y el historial de citas médicas, además de la información de su historial clínico.
