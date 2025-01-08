@@ -66,10 +66,10 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | Pruebas en la interfaz de usuario                                    |       |            |
 | Patrón materialized view para mantener estado                        |       |            |
 | Cachés o mecanismos de optimización de acceso a datos                |      | |
-| Consumo de API externa o almacenamiento en la nube                   |    ✔️   | [SendGrid](https://github.com/FIS2425/alert-svc/blob/8d00bf4040474ac19e1e31e69b208a4aff37056c/src/controllers/alertController.js#L2)           |
+| Consumo de API externa o almacenamiento en la nube                   |    ✔️   | [SendGrid](https://github.com/FIS2425/alert-svc/blob/f6dd1323fe7a8a316d49c0b93ac80c1f44b1591d/src/controllers/alertController.js#L5-L20)|
 | Mecanismo de autenticación basado en JWT o equivalente               |    ✔️ |  [Middleware de Auth](https://github.com/FIS2425/staff-svc/blob/main/src/middleware/verifyAuth.js)|
-| Implementación del patrón "circuit breaker"                          |    ✔️   | [Opossum](https://github.com/FIS2425/alert-svc/blob/8d00bf4040474ac19e1e31e69b208a4aff37056c/src/controllers/alertController.js#L3C1-L3C38)           |
-| Microservicio adicional con arquitectura serverless                  |    ✔️   | [Alert con Knative](https://github.com/FIS2425/alert-svc/blob/main/kubernetes/alert-svc-service.yaml)           |
+| Implementación del patrón "circuit breaker"                          |    ✔️   | [Opossum](https://github.com/FIS2425/alert-svc/blob/f6dd1323fe7a8a316d49c0b93ac80c1f44b1591d/src/controllers/alertController.js#L23-L45)           |
+| Microservicio adicional con arquitectura serverless                  |    ✔️   | [Alert con Knative](https://github.com/FIS2425/alert-svc/blob/develop/kubernetes/alert-svc-service.yaml)           |
 | Gestión de capacidad como throttling o feature toggles               |   ✔️   |  [Feature Toggle](https://github.com/FIS2425/staff-svc/blob/cb2fc8304a642b64f169e449c50169b5dfce087e/src/controllers/doctorController.js#L8C1-L67C6)          |
 | Otras extensiones acordadas con el profesor                          |       |            |
 
@@ -128,6 +128,6 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 [clockify aitor](https://app.clockify.me/shared/677d6dc7ebf9ce23b4dde56e)
 ---
 ## **DEMO**
-- **Link:** [Insert a link to the video showing the microservice in action]
+- [Link a la DEMO](https://youtu.be/JvN1B4DUn44)
 
 ---
