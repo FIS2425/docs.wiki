@@ -94,7 +94,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | CA de la aplicación con > 2 planes y con API externa                      |    ✔️   | [CA](https://github.com/FIS2425/docs/tree/main/agreement)|
 | Doc de Resumen del microservicio                     |    ✔️   | [Esta wiki](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez)           |
 | Vídeo del microservicio o app funcionando                       |    ✔️   | Final de la wiki en [DEMO](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez#demo)           |
-| Presentación de 30 minutos por grupo                       |    ✔️   | Se realiza en clase [ppt](https://www.canva.com/design/DAGbb5Fw5jU/TlBWQMOB_KBxOjySXxj6xQ/edit).          |
+| Presentación de 30 minutos por grupo                       |    ✔️   | Se realiza en clase.          |
 
 
 ### Hasta 7 ptos
