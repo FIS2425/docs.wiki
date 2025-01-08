@@ -53,7 +53,7 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 |API REST: GET, POST, PUT y DELETE|[✅]|[API](https://github.com/FIS2425/payment-svc/blob/develop/openapi.md)|
 |Autenticación|[✅]|[Middleware](https://github.com/FIS2425/authorization-svc/tree/main/src)|
 |Frontend|[✅]|[Frontend](https://github.com/FIS2425/frontend/tree/main)|
-|Desplegado y accesible|[✅] |(https://cloudmedix.netlify.app/)|
+|Desplegado y accesible|[✅] |[Aplicacion](https://cloudmedix.netlify.app/)|
 |Versionado|[✅]|[API YAML](https://github.com/FIS2425/payment-svc/blob/develop/openapi.yaml)|
 |Documentación de la API|[✅]|[API](https://github.com/FIS2425/payment-svc/blob/develop/openapi.md)|
 |MongoDB|[✅]|[Conexión](https://github.com/FIS2425/payment-svc/blob/develop/src/config/index.js)|
