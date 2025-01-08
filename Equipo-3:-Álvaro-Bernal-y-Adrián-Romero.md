@@ -108,7 +108,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 
 | Característica                              | Cumplido | Evidencia                                                                                                                                               |
 | ------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Frontend con rutas y navegación             | ✅      | [Imágenes](##imágenes)                                                                                                                                 |
+| Frontend con rutas y navegación             | ✅      | [Imágenes](#imágenes)                                                                                                                                 |
 | Pruebas en interfaz de usuario              | [ ]      |                                                                                                                                                         |
 | Materialized view para otros microservicios | ✅      | [Appointments-Workshifts](https://github.com/FIS2425/appointment-svc/blob/main/src/config/workshiftSync.js)                                             |
 | Cachés u optimización de acceso a datos     | ✅      | [Caché](https://github.com/FIS2425/appointment-svc/blob/ef4ad1eb18a74f4369c3e6df591d8baa381258a1/src/utils/weather.js#L56)                              |
