@@ -70,7 +70,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 | Mecanismo de autenticación basado en JWT o equivalente               |    ✔️ |  [Middleware de Auth](https://github.com/FIS2425/staff-svc/blob/main/src/middleware/verifyAuth.js)|
 | Implementación del patrón "circuit breaker"                          |    ✔️   | [Opossum](https://github.com/FIS2425/alert-svc/blob/8d00bf4040474ac19e1e31e69b208a4aff37056c/src/controllers/alertController.js#L3C1-L3C38)           |
 | Microservicio adicional con arquitectura serverless                  |    ✔️   | [Alert con Knative](https://github.com/FIS2425/alert-svc/blob/main/kubernetes/alert-svc-service.yaml)           |
-| Gestión de capacidad como throttling o feature toggles               |   ✔️   |  [Feature Toggle](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L29-L75)          |
+| Gestión de capacidad como throttling o feature toggles               |   ✔️   |  [Feature Toggle](https://github.com/FIS2425/staff-svc/blob/cb2fc8304a642b64f169e449c50169b5dfce087e/src/controllers/doctorController.js#L8C1-L67C6)          |
 | Otras extensiones acordadas con el profesor                          |       |            |
 
 ### App Básica
@@ -116,7 +116,7 @@ Documentación de la [API de Alert](https://github.com/FIS2425/alert-svc/blob/ma
 ### Hasta 10 ptos
 |          Criterio                                                    | Cumplido |        Evidencia       |
 |----------------------------------------------------------------------|----------|------------------------|
-| Feature Toggle                       |    ✔️   | [StaffController](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L29-L75)           |
+| Feature Toggle                       |    ✔️   | [StaffController](https://github.com/FIS2425/staff-svc/blob/cb2fc8304a642b64f169e449c50169b5dfce087e/src/controllers/doctorController.js#L8C1-L67C6)           |
 | 6 microservicios avanzados                       |    ✔️   | Cumplimos [6](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/#microservicio-avanzado)          |
 | 4 app avanzada                       |    ✔️   | Cumplimos [4](https://github.com/FIS2425/docs/wiki/Equipo-4-%E2%80%90-Carlos-Baquero-y-Aitor-Rodr%C3%ADguez/#app-avanzada)|
 
