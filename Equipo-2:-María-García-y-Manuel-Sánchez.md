@@ -17,11 +17,12 @@
 
 ## **Descripción del API Rest**
 **Descripción general**
-El **API REST de Payment Service** está diseñado para gestionar pagos y crear clínicas. 
-La informacion relativa a este microservicio se encuentra disponible en [Documentacion](https://github.com/FIS2425/payment-svc/blob/develop/openapi.yaml).
+
+El **API REST de Payment Service** está diseñado para gestionar pagos, planes y crear clínicas. 
+La información relativa a este microservicio se encuentra disponible en [Documentacion](https://github.com/FIS2425/payment-svc/blob/develop/openapi.yaml).
 
 El **API REST de Patient Service** está diseñado para gestionar pacientes. 
-La informacion relativa a este microservicio se encuentra disponible en [Documentacion](https://github.com/FIS2425/patient-svc/blob/develop/openapi.yaml).
+La información relativa a este microservicio se encuentra disponible en [Documentacion](https://github.com/FIS2425/patient-svc/blob/develop/openapi.yaml).
 
 
 ## **Endpoints principales**
