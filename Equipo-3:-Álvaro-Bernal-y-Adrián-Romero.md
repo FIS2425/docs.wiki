@@ -108,7 +108,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 
 | Característica                              | Cumplido | Evidencia                                                                                                                                               |
 | ------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Frontend con rutas y navegación             | ✅      | Captura de una vista                                                                                                                                    |
+| Frontend con rutas y navegación             | ✅      | [Imágenes](## Imágenes)                                                                                                                                 |
 | Pruebas en interfaz de usuario              | [ ]      |                                                                                                                                                         |
 | Materialized view para otros microservicios | ✅      | [Appointments-Workshifts](https://github.com/FIS2425/appointment-svc/blob/main/src/config/workshiftSync.js)                                             |
 | Cachés u optimización de acceso a datos     | ✅      | [Caché](https://github.com/FIS2425/appointment-svc/blob/ef4ad1eb18a74f4369c3e6df591d8baa381258a1/src/utils/weather.js#L56)                              |
@@ -177,10 +177,10 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 | Extra: Permission Toggle | ✅      | Toggle de permisos mediante [configuracion](https://github.com/FIS2425/authorization-svc/blob/8584afbb06d1f21a4b0599037f4c114fb5a6141c/populators/Role.js#L18-L89) |
 
 ## Clockify
-
+[Enlace al report](https://github.com/FIS2425/docs/blob/main/report.pdf)
 
 ## Enlace al vídeo
-[Enlace al report](https://github.com/FIS2425/docs/blob/main/report.pdf)
+[Enlace al video](https://github.com/FIS2425/docs/blob/main/report.pdf)
 
 ## Imágenes
 
