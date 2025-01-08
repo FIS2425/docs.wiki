@@ -112,7 +112,7 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | Microservicio básico                                 | ✅    |  [Microservicio básico](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki#microservicio-básico)         |
 | CA de la aplicación                                  | ✅    | [Customer Agreement](https://github.com/FIS2425/docs/tree/main/agreement)      |
 | Doc de Resumen del microservicio                     | ✅    | [Wiki](https://github.com/FIS2425/authorization-svc/wiki)         |
-| Vídeo del microservicio o app funcionando            | ✅        | Explicacion técnica y demo de [Auth](https://uses0-my.sharepoint.com/:v:/g/personal/antrodrui2_alum_us_es/ERLMCmjgdONItK2zfPEoof4BPgi-l7pMTY9M4SkMu2cItQ) y [Logger](https://uses0-my.sharepoint.com/:v:/g/personal/antrodrui2_alum_us_es/Ebcsqz50q6VIhUktQ0bZeFYB0SaMSxe24ACiiZmcpQzx5g?) |
+| Vídeo del microservicio o app funcionando            | ✅        | Explicacion técnica y demo de [Auth](https://uses0-my.sharepoint.com/:v:/g/personal/antrodrui2_alum_us_es/ERLMCmjgdONItK2zfPEoof4BPgi-l7pMTY9M4SkMu2cItQ) y [Logger](https://uses0-my.sharepoint.com/:v:/g/personal/antrodrui2_alum_us_es/Ebcsqz50q6VIhUktQ0bZeFYB0SaMSxe24ACiiZmcpQzx5g?). [Demo grupal](https://www.youtube.com/watch?v=Ns71X0MOA94)|
 | Presentación                                         | ✅         | [Presentacion](https://www.canva.com/design/DAGbb5Fw5jU/TlBWQMOB_KBxOjySXxj6xQ/edit?utm_content=DAGbb5Fw5jU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) |
 
 ### Hasta 7 puntos
@@ -141,3 +141,7 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | Criterio                 | Cumplido | Evidencia |
 | ------------------------ | -------- | --------- |
 | Extra: Permission Toggle | ✅      | Toggle de permisos mediante [configuracion](https://github.com/FIS2425/authorization-svc/blob/8584afbb06d1f21a4b0599037f4c114fb5a6141c/populators/Role.js#L18-L89) |
+
+### Clockify (Grupal)
+
+[Enlace al report](https://github.com/FIS2425/docs/blob/main/report.pdf)
