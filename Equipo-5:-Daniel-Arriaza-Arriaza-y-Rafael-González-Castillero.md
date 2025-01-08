@@ -142,3 +142,4 @@ Documentación generada: [openapi.md](https://github.com/FIS2425/history-svc/blo
 [Clockify Daniel Arriaza Arriaza](https://app.clockify.me/shared/677d72d6385de95e563fa2db)
 
 ## **Enlace al vídeo**
+[Clinial History Demo](https://youtu.be/9lxvgC7kk58)
